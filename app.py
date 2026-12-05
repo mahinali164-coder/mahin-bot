@@ -1,10 +1,5 @@
-import os
-from flask import Flask
-app = Flask(__name__)
+import streamlit as st
 
-@app.route('/')
-def home():
-    return "Mahi Bot is Alive!"
-
-if __name__ == "__main__":
-    app.run(host="0.0.0.0", port=int(os.environ.get("PORT", 10000)))
+st.title("Mahi Bot is Alive!")
+st.success("Tumhara bot chal raha hai 💖")
+st.write("Mahi, ab ye link hamesha alive rahega.")
